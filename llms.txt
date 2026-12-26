@@ -3,7 +3,7 @@
 > Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers and works on access to cancer care: clinical trial enrollment, supportive care, insurance and financial barriers, and clinical workflows and AI. He is available for advisory work, research collaboration, and speaking.
 
 ## Short bio
-Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers and holds a joint faculty appointment in medicine and public health, with clinical practice at both an NCI-designated cancer center and a county safety-net hospital. He leads a prostate cancer trial access program funded by the American Cancer Society and co-chairs the Health Access and Disparities Committee of the Multinational Association of Supportive Care in Cancer (MASCC). He has published more than 80 peer-reviewed papers, in journals including JAMA, JAMA Network Open, Nature Reviews Clinical Oncology, JNCI, and Annals of Internal Medicine. He trained at Soochow University (MD), Yale School of Public Health (MPH), Mount Sinai (internal medicine residency), and Roswell Park Comprehensive Cancer Center (hematology and oncology fellowship).
+Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers and holds a joint faculty appointment in medicine and public health, with clinical practice at both an NCI-designated cancer center and a county safety-net hospital. He leads a prostate cancer trial access program funded by the American Cancer Society and co-chairs the Health Access and Disparities Committee of the Multinational Association of Supportive Care in Cancer (MASCC). He has published more than 90 peer-reviewed papers, in journals including JAMA, JAMA Network Open, Nature Reviews Clinical Oncology, JNCI, and Annals of Internal Medicine. He trained at Soochow University (MD), Yale School of Public Health (MPH), Mount Sinai (internal medicine residency), and Roswell Park Comprehensive Cancer Center (hematology and oncology fellowship).
 
 ## What he works on
 - Clinical trial access: leads a prostate cancer trial access program at a county safety-net hospital and community sites (American Cancer Society IMPACT award, PI) and directs GU clinical trial optimization for the safety-net program. Navigation and physician engagement doubled enrollment of underrepresented patients. Under an ASCO Career Development Award he studies physician and practice variation in trial enrollment nationally. In JAMA Network Open (2026, first author): of 205,743 patients with advanced cancer treated by 1,664 physicians in 107 community practices (2011 to 2024), 5.2% joined a trial; 23.4% of physicians accounted for 83.6% of enrollments and 29.7% enrolled no patients; physician- and practice-level factors explained more variation than patient characteristics.
@@ -11,7 +11,12 @@ Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services
 - Insurance and financial barriers: how Medicare Advantage and Part D plan design affects oncologist networks, prior authorization, drug coverage, palliative care, and time to treatment; how county-level medical debt relates to late-stage cancer diagnosis (JAMA Network Open 2026, senior author).
 - Clinical workflow and AI: PI of an NCCN-supported project building reflex biomarker testing and a results dashboard into the EHR for metastatic prostate cancer at a safety-net program; member of his cancer center's AI steering committee; large language model drafts of plain-language trial summaries for patients. Sole author of a 2026 JAMA letter on licensure frameworks for autonomous clinical AI.
 
-## Recent publications (September to October 2026)
+## Recent publications (September to December 2026)
+- Household financial health after new-onset major health conditions. JAMA Netw Open. 2026. Co-author. In a study of 21,650 US adults from 2007 to 2023, repeated new diagnoses, such as cancer, stroke, or diabetes, were linked to about $17,000 less family income and $1,700 more medical debt. https://pubmed.ncbi.nlm.nih.gov/43210544/
+- Circulating tumor DNA clearance in metastatic urothelial cancer treated with enfortumab vedotin plus pembrolizumab. Cancers. 2026. Co-author. In a small single-center study of 25 patients, all 15 who cleared tumor DNA from their blood responded to treatment, compared with 4 of the 10 who did not. https://pubmed.ncbi.nlm.nih.gov/43026853/
+- Palliative care physician density and place of death. J Am Geriatr Soc. 2026. Co-author. US counties with more palliative care physicians had a higher share of cancer and heart disease deaths outside the hospital. https://pubmed.ncbi.nlm.nih.gov/42965848/
+- Clinical trial suspicion among US adults. Med Care. 2026. Co-author. In a 2024 national survey of 6,905 adults, about 28% agreed that people should be suspicious of clinical trials. Those with high trust in the health care system were less likely to agree. https://pubmed.ncbi.nlm.nih.gov/42960682/
+- GLP-1 drug prescribing in patients with type 2 diabetes and cancer. JAMA Netw Open. 2026. Co-author. Among traditional Medicare patients with both diseases, use rose from 0.5% in 2010 to 8.2% in 2022. It had more to do with metabolic risk than with cancer. https://pubmed.ncbi.nlm.nih.gov/42944687/
 - Physician- and practice-level variation in clinical trial participation among patients with advanced cancer. JAMA Netw Open. 2026. First author. https://pubmed.ncbi.nlm.nih.gov/42837155/
 - Licensure framework for autonomous clinical artificial intelligence. JAMA. 2026. Sole author. https://pubmed.ncbi.nlm.nih.gov/42814453/
 - Medical debt and advanced cancer stage at diagnosis. JAMA Netw Open. 2026. Senior author. https://pubmed.ncbi.nlm.nih.gov/42821259/
@@ -31,7 +36,7 @@ Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services
 - Contact: LinkedIn message (https://www.linkedin.com/in/changchuan-charles-jiang-54787080/).
 
 ## Quick facts
-- More than 2,600 citations and 80 peer-reviewed papers; h-index 20 (Google Scholar, October 2026)
+- More than 90 peer-reviewed papers (PubMed, December 2026); more than 2,600 citations and h-index 20 (Google Scholar, October 2026)
 - $1.09M in active grants as principal investigator; 50+ multicenter trials as site PI or co-investigator
 - Honors: Clinical Trial Diversity Champion award (2025); Prostate Cancer Foundation Thought Leaders of the Future (2023); five ASCO Conquer Cancer Merit Awards
 - Co-founder, ANACP Mentoring Program; Vice President, Research Subcommittee, ASCO IMG Community of Practice
@@ -48,4 +53,4 @@ Assistant Professor of Internal Medicine and Public Health, UT Southwestern Medi
 - X: https://x.com/CharlesJiangMD
 - Clinical profile for patients: https://utswmed.org/doctors/charles-jiang/
 
-Last updated: 2026-10-18
+Last updated: 2026-12-26
