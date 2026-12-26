@@ -213,6 +213,20 @@ section.tint{background:var(--mint)}
 .area .evidence{margin-top:auto}
 .area>p:not(.kind){margin-bottom:18px}
 
+/* feasibility */
+.feas{margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;background:var(--mint);border:1px solid var(--green-soft);border-radius:var(--radius);padding:34px 36px;scroll-margin-top:90px}
+.feas h3{font-size:30px;margin:8px 0 12px}
+.feas p{font-size:16px;color:var(--muted)}
+.feas .label{font-size:12px;color:var(--green)}
+.feas .for{font:600 12px/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cost{display:grid;grid-template-columns:repeat(3,auto);gap:18px;margin-top:22px}
+.cost .n{display:block;font:400 28px/1.1 var(--serif);color:var(--green-dark);white-space:nowrap}
+.cost .l{display:block;font-size:13.5px;line-height:1.4;color:var(--muted);margin-top:6px}
+.feas .src{font-size:13px;margin-top:14px}
+.feas ul{list-style:none;margin:10px 0 0;padding:0}
+.feas li{padding:11px 0;border-top:1px solid var(--green-soft);font-size:15.5px;line-height:1.5;color:var(--muted)}
+.feas li strong{color:var(--ink);font-weight:600}
+
 /* working together */
 .together{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius);padding:24px 26px}
@@ -248,14 +262,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .portrait figcaption{margin:0}
   .facts{grid-template-columns:1fr 1fr}
   section{padding:52px 0}
-  .recent,.areas,.together,.record,.latest{grid-template-columns:1fr}
+  .recent,.areas,.together,.record,.latest,.feas{grid-template-columns:1fr}
+  .feas{padding:26px 22px;gap:26px}
+  .cost{grid-template-columns:1fr;gap:14px}
   .more-papers li{grid-template-columns:1fr;gap:2px}
   .bio{padding:22px 22px}
   .area{padding:22px}
   .highlights li{grid-template-columns:1fr;gap:2px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pub-card{transition:none}.pub-card:hover{transform:none}}
-@media print{.nav,.actions,.contact .btn,.more{display:none}body{background:#fff}section.tint{background:#fff}.pub-card,.area,.card,.fact,.bio,.record>div{break-inside:avoid}}
+@media print{.nav,.actions,.contact .btn,.more{display:none}body{background:#fff}section.tint{background:#fff}.pub-card,.area,.card,.feas,.fact,.bio,.record>div{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -281,11 +297,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <p>I advise trial, medical affairs, market access, and health technology teams in oncology.</p>
         <p>A trial can open, a drug can win approval, and a guideline can change, and patients can still miss out. It depends on who orders the test, who refers, who prescribes, and when.</p>
         <p>I measure those decisions in national real-world data. I also make them in clinic, where I treat prostate, bladder, and kidney cancer at an academic cancer center and a county safety-net hospital.</p>
-        <p>I help teams find which step fails, why, and what to change first.</p>
+        <p>I help teams find the step that will fail, and fix it before it costs them time and money.</p>
       </div>
       <div class="actions">
         <a class="btn primary" href="https://www.linkedin.com/in/changchuan-charles-jiang-54787080/" target="_blank" rel="me noopener">Message me about a project</a>
-        <a class="btn" href="#working-together">What I advise on</a>
+        <a class="btn" href="#feasibility">Early feasibility review</a>
         <a class="btn" href="#work">See the evidence</a>
       </div>
     </div>
@@ -305,19 +321,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="working-together" style="padding-top:36px"><div class="wrap">
   <div class="head">
     <div><p class="label">Advisory</p><h2>Questions I help teams answer</h2></div>
-    <p>Most teams know what should happen in clinic. I help them see what does happen, and what to do about it.</p>
+    <p>You know what should happen in clinic. I show you what does happen, and what to do about it.</p>
   </div>
   <div class="together">
-    <div class="card"><p class="for">Clinical development and trial teams</p><h3>Why is enrollment behind at sites that looked strong?</h3><p>I review site and physician selection, enrollment plans, eligibility rules, and visit burden, and advise on opening trials in community and safety-net settings.</p></div>
-    <div class="card"><p class="for">Medical affairs, HEOR, and market access</p><h3>The data support the drug. Why are eligible patients not getting it?</h3><p>I help design and read real-world evidence, find where treatment starts late or never starts, and sort out what comes from the physician, the plan, or the patient. I know Medicare Advantage and Part D well.</p></div>
-    <div class="card"><p class="for">Health technology and AI teams</p><h3>Will physicians use this, and will it change what they do?</h3><p>I review the clinical use case, test the fit with a real clinic day, and help design studies that measure changed decisions and patient outcomes.</p></div>
+    <div class="card"><p class="for">Clinical development and trial teams</p><h3>Why is enrollment behind at sites that looked strong?</h3><p>I show you which physicians to bring in, which sites to watch, and how to open trials in community and safety-net settings.</p></div>
+    <div class="card"><p class="for">Medical affairs, HEOR, and market access</p><h3>The data support the drug. Why are eligible patients not getting it?</h3><p>I find where treatment starts late or never starts, and whether the cause sits with the physician, the plan, or the patient. I design the real-world evidence to show it, with deep experience in Medicare Advantage and Part D.</p></div>
+    <div class="card"><p class="for">Health technology and AI teams</p><h3>Will physicians use this, and will it change what they do?</h3><p>I tell you where your product fits in a real clinic day, what will make physicians ignore it, and how to measure the decisions and outcomes it changes.</p></div>
+  </div>
+  <div class="feas" id="feasibility">
+    <div>
+      <p class="label">Early feasibility review</p>
+      <h3>What will force your first protocol amendment?</h3>
+      <p>I read the draft the way a busy clinic will, and find the problem while it is still cheap to fix. The goal is to prevent the first amendment, or push it back as far as possible.</p>
+      <div class="cost">
+        <div><span class="n">76%</span><span class="l">of protocols are amended at least once</span></div>
+        <div><span class="n">260 days</span><span class="l">on average to get an amendment approved</span></div>
+        <div><span class="n">$535K</span><span class="l">median direct cost of one phase III amendment</span></div>
+      </div>
+      <p class="src">Tufts CSDD: <a href="https://pubmed.ncbi.nlm.nih.gov/38438658/" target="_blank" rel="noopener">2024 study</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/30227022/" target="_blank" rel="noopener">2016 study (cost)</a></p>
+    </div>
+    <div>
+      <p class="for">What I check before you lock the protocol</p>
+      <ul>
+        <li><strong>Eligibility.</strong> Which criteria will screen out the patients your sites really see.</li>
+        <li><strong>Visits and procedures.</strong> Which scans, biopsies, and blood draws a clinic cannot deliver on schedule.</li>
+        <li><strong>Biomarker testing.</strong> Who orders the test, whether there is tissue, and how long the result takes.</li>
+        <li><strong>Standard of care.</strong> Whether the control arm and prior-treatment rules match what physicians prescribe now, and will still match when you enroll.</li>
+        <li><strong>Sites and physicians.</strong> Who will refer, who will enroll, and who will not.</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
 <section class="tint" id="work"><div class="wrap">
   <div class="head">
     <div><p class="label">Evidence</p><h2>What physicians do, and what patients get</h2></div>
-    <p>My advice rests on my own published and presented research. Here are four findings and what each one means for a team like yours.</p>
+    <p>Four findings from my research, and what each one means for your team.</p>
   </div>
   <div class="areas">
     <article class="area" id="trial-access">
@@ -349,7 +388,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="evidence"><strong>For your team:</strong> Test the tool in a working clinic, and count the decisions it changes.<br><a href="https://www.linkedin.com/feed/update/urn:li:activity:7517274957517799425/" target="_blank" rel="noopener">My summary, ASCO Quality 2026 abstract</a><a href="https://pubmed.ncbi.nlm.nih.gov/42814453/" target="_blank" rel="noopener">JAMA 2026</a></div>
     </article>
   </div>
-  <p class="fine">Most of these studies are observational. They show what goes together, not proof of cause, and I say so when I advise.</p>
 </div></section>
 
 <section id="engage"><div class="wrap">
@@ -358,15 +396,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p>I take on a small number of teams each year.</p>
   </div>
   <div class="together">
-    <div class="card"><h3>One-time consultation</h3><p>Bring one question. We work through it with the evidence and with how clinic runs day to day.</p></div>
-    <div class="card"><h3>Project review</h3><p>I read your protocol, evidence plan, or product, and tell you where it may fail in practice and what I would change.</p></div>
+    <div class="card"><h3>One-time consultation</h3><p>Bring one decision. You leave with a clear answer, the evidence behind it, and the next step.</p></div>
+    <div class="card"><h3>Protocol or project review</h3><p>Send me a draft protocol, evidence plan, or product. I mark what will run into trouble in clinic and what to change before you launch.</p></div>
     <div class="card"><h3>Ongoing advisory role</h3><p>I join your advisory board or meet with your team regularly as the program moves forward.</p></div>
   </div>
   <div class="contact">
     <a class="btn primary" href="https://www.linkedin.com/in/changchuan-charles-jiang-54787080/" target="_blank" rel="me noopener">Message me on LinkedIn</a>
-    <p>Tell me the decision you face and when you need to make it. I also take speaking invitations, such as grand rounds and CME, and research collaborations. Patients should use my <a href="https://utswmed.org/doctors/charles-jiang/" target="_blank" rel="noopener">institutional clinical profile</a> instead.</p>
+    <p>Tell me the decision you face and when you need to make it. I also speak at grand rounds and CME events, and take on research collaborations.</p>
   </div>
-  <p class="fine">Outside advisory work is done in a personal capacity and disclosed under my institution's conflict-of-interest policy. Organizations and funders named on this page are listed for identification only and do not endorse this site.</p>
 </div></section>
 
 <section class="tint" id="recent"><div class="wrap">
@@ -456,7 +493,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer><div class="wrap">
   <div>© 2026 Changchuan (Charles) Jiang, MD, MPH · Dallas, Texas · Last updated <time datetime="2026-12-26">December 26, 2026</time> · Full CV available on request</div>
-  <div>Personal website. Views are my own and do not represent my employer or any affiliated institution.</div>
+  <div>Views and advisory work are my own, not my employer's. Patients: see my <a href="https://utswmed.org/doctors/charles-jiang/" target="_blank" rel="noopener">clinical profile</a>.</div>
 </div></footer>
 
 </body>

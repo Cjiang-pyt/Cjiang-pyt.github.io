@@ -34,7 +34,8 @@ Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services
 - Media: MedPage Today coverage of the medical debt study (October 8, 2026): https://www.medpagetoday.com/hematologyoncology/othercancers/123259 ; OncoDaily on trial access (October 7, 2026): https://oncodaily.com/science/changchuan-jiang-603343
 
 ## Advisory and collaboration
-He helps teams find which step of care fails, why, and what to change first.
+He helps teams find the step that will fail, and fix it before it costs them time and money.
+- Early feasibility review: reads a draft protocol before it is locked to prevent or postpone the first protocol amendment. Checks eligibility criteria, visits and procedures, biomarker testing, standard of care and control arm, and site and physician selection.
 - Clinical development and trial teams ("Why is enrollment behind at sites that looked strong?"): site and physician selection, enrollment planning, eligibility and visit-burden review, opening trials in community and safety-net settings.
 - Medical affairs, HEOR, and market access ("Why are eligible patients not getting the drug?"): real-world evidence design and interpretation, treatment that starts late or never starts, Medicare Advantage and Part D, utilization management.
 - Health technology and AI teams ("Will physicians use this, and will it change what they do?"): clinical use-case review, workflow fit, evaluation design.
