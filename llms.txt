@@ -1,6 +1,6 @@
 # Charles Jiang, MD, MPH
 
-> Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers and works on access to cancer care: clinical trial enrollment, supportive care, insurance and financial barriers, and clinical workflows and AI. He is available for advisory work, research collaboration, and speaking.
+> Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers. He studies how physicians practice and what happens to patients who never get proven care, and he advises trial, medical affairs, market access, and health technology teams in oncology. He is available for advisory work, research collaboration, and speaking.
 
 ## Short bio
 Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services researcher in Dallas, Texas. He treats prostate, bladder, and kidney cancers and holds a joint faculty appointment in medicine and public health, with clinical practice at both an NCI-designated cancer center and a county safety-net hospital. He leads a prostate cancer trial access program funded by the American Cancer Society and co-chairs the Health Access and Disparities Committee of the Multinational Association of Supportive Care in Cancer (MASCC). He has published more than 90 peer-reviewed papers, in journals including JAMA, JAMA Network Open, Nature Reviews Clinical Oncology, JNCI, and Annals of Internal Medicine. He trained at Soochow University (MD), Yale School of Public Health (MPH), Mount Sinai (internal medicine residency), and Roswell Park Comprehensive Cancer Center (hematology and oncology fellowship).
@@ -10,6 +10,11 @@ Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services
 - Supportive care: Co-Chair of the MASCC Health Access and Disparities Committee (member since 2023, co-chair since 2025). Research on transportation barriers, financial hardship, the value of palliative care, and insurance barriers to supportive medications.
 - Insurance and financial barriers: how Medicare Advantage and Part D plan design affects oncologist networks, prior authorization, drug coverage, palliative care, and time to treatment; how county-level medical debt relates to late-stage cancer diagnosis (JAMA Network Open 2026, senior author).
 - Clinical workflow and AI: PI of an NCCN-supported project building reflex biomarker testing and a results dashboard into the EHR for metastatic prostate cancer at a safety-net program; member of his cancer center's AI steering committee; large language model drafts of plain-language trial summaries for patients. Sole author of a 2026 JAMA letter on licensure frameworks for autonomous clinical AI.
+
+## Key findings on physician practice and outcomes
+- Trial enrollment: 23% of physicians accounted for 84% of enrollments and 30% enrolled no one (JAMA Netw Open 2026, first author). https://pubmed.ncbi.nlm.nih.gov/42837155/
+- Treatment uptake: 25% of 3,215 patients aged 65 or older with metastatic hormone-sensitive prostate cancer started a novel hormonal drug within 45 days of diagnosis (JCO Oncol Pract 2026, senior author). https://pubmed.ncbi.nlm.nih.gov/42024832/
+- Outcomes: after radical cystectomy for bladder cancer in Texas, safety-net hospitals without an NCI cancer center affiliation had lower odds of neoadjuvant chemotherapy and lymph node dissection and worse survival than NCI-designated centers (hazard ratio 1.28; JCO Oncol Pract 2026, co-author). https://pubmed.ncbi.nlm.nih.gov/41494137/
 
 ## Recent publications (September to December 2026)
 - Household financial health after new-onset major health conditions. JAMA Netw Open. 2026. Co-author. In a study of 21,650 US adults from 2007 to 2023, repeated new diagnoses, such as cancer, stroke, or diabetes, were linked to about $17,000 less family income and $1,700 more medical debt. https://pubmed.ncbi.nlm.nih.gov/43210544/
@@ -29,9 +34,11 @@ Changchuan (Charles) Jiang, MD, MPH, is a medical oncologist and health services
 - Media: MedPage Today coverage of the medical debt study (October 8, 2026): https://www.medpagetoday.com/hematologyoncology/othercancers/123259 ; OncoDaily on trial access (October 7, 2026): https://oncodaily.com/science/changchuan-jiang-603343
 
 ## Advisory and collaboration
-- Clinical development and trial teams: feasibility and enrollment planning, eligibility and visit-burden review, site activation in community and safety-net settings; clinical depth in prostate, bladder, and kidney cancer.
-- Medical affairs, HEOR, and market access: real-world evidence design and interpretation, Medicare Advantage and Part D, utilization management, patient access barriers.
-- Health technology and AI teams: clinical use-case review, workflow fit, evaluation design.
+He helps teams find which step of care fails, why, and what to change first.
+- Clinical development and trial teams ("Why is enrollment behind at sites that looked strong?"): site and physician selection, enrollment planning, eligibility and visit-burden review, opening trials in community and safety-net settings.
+- Medical affairs, HEOR, and market access ("Why are eligible patients not getting the drug?"): real-world evidence design and interpretation, treatment that starts late or never starts, Medicare Advantage and Part D, utilization management.
+- Health technology and AI teams ("Will physicians use this, and will it change what they do?"): clinical use-case review, workflow fit, evaluation design.
+- Formats: one-time consultation, project review, or ongoing advisory role.
 - Also open to research collaborations, advisory boards, grand rounds, and CME.
 - Contact: LinkedIn message (https://www.linkedin.com/in/changchuan-charles-jiang-54787080/).
 
